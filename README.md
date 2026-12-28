@@ -1,6 +1,13 @@
 # Prévision de la demande d'aide sociale
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-R%C3%A9gression%20logistique-FF6F00)
+![Tests](https://github.com/sanadOussama/ml-prevision-demande-aide-sociale/actions/workflows/tests.yml/badge.svg)
+![Licence](https://img.shields.io/badge/Licence-MIT-2E7D32)
+
 Projet de machine learning simple et explicable, pensé pour un ingénieur statisticien.
+
+**Résultat : 74,7 % d'exactitude** sur le jeu de test synthétique. Détails et interprétation dans [RESULTS.md](RESULTS.md).
 
 ## Question
 
